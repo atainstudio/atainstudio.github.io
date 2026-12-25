@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6761421364">
+<title>Eggcersize programı</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f2f2f7; --card:#fff; --sec:#6e6e73; --acc:#0a84ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1c1c1e; --sec:#98989d; } }
+  body { margin:0; font:17px -apple-system, system-ui, sans-serif; background:var(--bg); }
+  main { max-width:520px; margin:0 auto; padding:32px 20px 48px; }
+  h1 { font-size:30px; margin:0 0 4px; }
+  .sub { color:var(--sec); margin:0 0 24px; }
+  ul { list-style:none; padding:0; margin:0 0 24px; background:var(--card); border-radius:16px; }
+  li { padding:12px 16px; border-bottom:.5px solid rgba(128,128,128,.25); }
+  li:last-child { border-bottom:0; }
+  li b { display:block; font-weight:600; } li span { color:var(--sec); font-size:13px; }
+  a.btn { display:block; text-align:center; padding:16px; border-radius:16px; font-weight:600;
+          text-decoration:none; margin-bottom:12px; }
+  .pri { background:var(--acc); color:#fff; } .alt { background:var(--card); color:var(--acc); }
+  .err { color:var(--sec); }
+</style>
+</head>
+<body>
+<main id="m"><p class="err">Program yükleniyor…</p></main>
+<script>
+// Program adresin # sonrasında: base64url(deflate(JSON)). Sunucuya hiçbir veri gitmez.
+(async () => {
+  const m = document.getElementById("m");
+  const frag = location.hash.slice(1);
+  const store = "https://apps.apple.com/app/id6761421364";
+  try {
+    let b = frag.replace(/-/g, "+").replace(/_/g, "/");
+    while (b.length % 4) b += "=";
+    const bytes = Uint8Array.from(atob(b), c => c.charCodeAt(0));
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    const p = JSON.parse(await new Response(stream).text());
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    const det = i => i.reps ? `${i.sets} set × ${i.reps} tekrar`
+      : i.secs ? `${i.sets} set × ${i.secs >= 60 ? Math.floor(i.secs/60) + " dk " + (i.secs%60) + " sn" : i.secs + " sn"}`
+      : `${i.sets} set`;
+    document.title = p.name + " · Eggcersize";
+    m.innerHTML = `<h1>${esc(p.name)}</h1><p class="sub">${p.items.length} egzersizlik Eggcersize programı</p>
+      <ul>${p.items.map(i => `<li><b>${esc(i.name)}</b><span>${det(i)}</span></li>`).join("")}</ul>
+      <a class="btn pri" href="eggcersize://program#${frag}">Uygulamada Aç</a>
+      <a class="btn alt" href="${store}">Eggcersize'ı İndir</a>`;
+  } catch (e) {
+    m.innerHTML = `<h1>Program açılamadı</h1><p class="sub">Bağlantı eksik ya da bozuk görünüyor.</p>
+      <a class="btn alt" href="${store}">Eggcersize'ı İndir</a>`;
+  }
+})();
+</script>
+</body>
+</html>
