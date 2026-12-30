@@ -1,6 +1,24 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sabah</title>
-<style>:root{color-scheme:light dark}body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:40px 22px}a{color:#0a7aff}h2{margin-top:48px}</style></head>
-<body><h1>Sabah</h1>
-<p>Destek ve sorular için · Support: <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p><p><a href="privacy/">Gizlilik Politikası / Privacy Policy</a></p><p><a href="terms/">Kullanım Koşulları / Terms of Use</a></p><p>Atain Studio</p>
-</body></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalab</title>
+<link rel="canonical" href="https://atalab.dev/sabah/">
+<script>
+// Eski adres: aynı sayfanın atalab.dev'deki yerine gider. Uygulamanın söylediği dil ve # sonrası (paylaşılan program) korunur.
+(function () {
+  var h = location.hash, l = new URLSearchParams(location.search).get("lang") || (/^#(tr|en)$/.test(h) ? h.slice(1) : "");
+  if (/^#(tr|en)$/.test(h)) h = "";
+  var s = l === "tr" || l === "en", d = s ? l : /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+  location.replace("https://atalab.dev/" + (d === "tr" ? "tr/" : "") + "sabah/" + (s ? "?lang=" + l : "") + h);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://atalab.dev/tr/sabah/"></noscript>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:560px;margin:0 auto;padding:48px 22px;background:#F0F4EC;color:#0F3D2E}a{color:inherit}</style>
+</head>
+<body>
+<p>Bu sayfa taşındı: <a href="https://atalab.dev/tr/sabah/">atalab.dev/tr/sabah/</a></p>
+<p lang="en">This page has moved: <a href="https://atalab.dev/sabah/">atalab.dev/sabah/</a></p>
+</body>
+</html>

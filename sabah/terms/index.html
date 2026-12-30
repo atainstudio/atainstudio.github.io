@@ -1,44 +1,24 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sabah: Kullanım Koşulları / Terms of Use</title>
-<style>:root{color-scheme:light dark}body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:40px 22px}a{color:#0a7aff}h2{margin-top:48px}</style></head>
-<body><h1>Sabah: Kullanım Koşulları / Terms of Use</h1>
-<p><a href="#tr">Türkçe</a> · <a href="#en">English</a></p><h2 id="tr">Kullanım Koşulları</h2><p>Son güncelleme: 28 Aralık 2026</p><p>Sabah&#x27;ı kullanarak bu koşulları kabul etmiş olursun.</p>
-<p><strong>Kullanım izni</strong></p>
-<p>Atain Studio sana Sabah&#x27;ı kişisel ve ticari olmayan amaçla kendi iPhone&#x27;unda kullanmak için devredilemez, münhasır olmayan bir izin verir. Uygulamayı tersine mühendislikle çözmeye veya kopyalayıp dağıtmaya çalışmamayı kabul edersin.</p>
-<p><strong>Alarmın çalması garanti değildir</strong></p>
-<ul>
-<li>Sabah alarmın çalması için elinden geleni yapar; ancak alarmın zamanında çalacağını garanti etmeyiz. Telefonun kapalı olması, iOS ayarları, izinlerin reddedilmesi, sistem hataları veya yazılım güncellemeleri alarmın çalmasını engelleyebilir.</li>
-<li>Sistem alarm ekranındaki Durdur düğmesi ve telefonun yan tuşu alarmı susturabilir. Sabah&#x27;ın yedek alarm zinciri en iyi çaba esasıyla çalışır; &quot;kolay kaçılmaz&quot; bir uyanış hedefler, kaçılmazlık vaat etmez.</li>
-<li>Uygulamayı silersen alarmlar ve serin de gider.</li>
-<li>Önemli uyanışlar (uçuş, sınav, ilaç, iş vb.) için ikinci bir alarm kurmanı öneririz.</li>
-</ul>
-<p><strong>Sorumluluk sınırı</strong></p>
-<p>Yasaların izin verdiği ölçüde Atain Studio; alarmın çalmaması, geç kalma, veri kaybı veya uygulamanın kullanımından doğan dolaylı zararlardan sorumlu değildir. Sabah olduğu gibi sunulur. Zorunlu tüketici hakların saklıdır.</p>
-<p><strong>Fikri mülkiyet</strong></p>
-<p>Sabah&#x27;ın yazılımı, tasarımı, adı ve içeriği Atain Studio&#x27;ya aittir. Bu koşullar sana mülkiyet devretmez. Üçüncü taraf adları ve markaları sahiplerine aittir.</p>
-<p><strong>Değişiklik</strong></p>
-<p>Bu koşulları güncelleyebiliriz; yeni sürüm bu sayfada yayımlandığında geçerli olur.</p>
-<p><strong>Uygulanacak hukuk</strong></p>
-<p>Bu koşullara Türkiye hukuku uygulanır. Zorunlu tüketici mevzuatı saklıdır.</p>
-<p><strong>İletişim</strong></p>
-<p><a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p><h2 id="en">Terms of Use</h2><p>Last updated: 28 December 2026</p><p>By using Sabah you agree to these terms.</p>
-<p><strong>License</strong></p>
-<p>Atain Studio grants you a personal, non-commercial, non-transferable, non-exclusive license to use Sabah on your own iPhone. You agree not to reverse engineer, copy, or redistribute the app.</p>
-<p><strong>Alarms are not guaranteed</strong></p>
-<ul>
-<li>Sabah does its best to make your alarm ring, but we do not guarantee it will ring on time. A powered-off phone, iOS settings, denied permissions, system errors, or software updates can prevent an alarm from ringing.</li>
-<li>The Stop button on the system alarm screen and the phone&#x27;s side button can silence an alarm. Sabah&#x27;s backup alarm chain works on a best-effort basis; it aims for a wake-up that is hard to skip, and does not promise it cannot be skipped.</li>
-<li>If you delete the app, your alarms and streak are deleted too.</li>
-<li>For important wake-ups (flights, exams, medication, work), we recommend setting a second alarm.</li>
-</ul>
-<p><strong>Limitation of liability</strong></p>
-<p>To the extent permitted by law, Atain Studio is not liable for a missed alarm, lateness, data loss, or indirect damages arising from use of the app. Sabah is provided &quot;as is&quot;. Your mandatory consumer rights remain unaffected.</p>
-<p><strong>Intellectual property</strong></p>
-<p>The software, design, name, and content of Sabah belong to Atain Studio. These terms transfer no ownership to you. Third-party names and trademarks belong to their owners.</p>
-<p><strong>Changes</strong></p>
-<p>We may update these terms; the new version applies once published on this page.</p>
-<p><strong>Governing law</strong></p>
-<p>These terms are governed by the laws of Türkiye. Mandatory consumer law remains unaffected.</p>
-<p><strong>Contact</strong></p>
-<p><a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-</body></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalab</title>
+<link rel="canonical" href="https://atalab.dev/sabah/terms/">
+<script>
+// Eski adres: aynı sayfanın atalab.dev'deki yerine gider. Uygulamanın söylediği dil ve # sonrası (paylaşılan program) korunur.
+(function () {
+  var h = location.hash, l = new URLSearchParams(location.search).get("lang") || (/^#(tr|en)$/.test(h) ? h.slice(1) : "");
+  if (/^#(tr|en)$/.test(h)) h = "";
+  var s = l === "tr" || l === "en", d = s ? l : /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+  location.replace("https://atalab.dev/" + (d === "tr" ? "tr/" : "") + "sabah/terms/" + (s ? "?lang=" + l : "") + h);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://atalab.dev/tr/sabah/terms/"></noscript>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:560px;margin:0 auto;padding:48px 22px;background:#F0F4EC;color:#0F3D2E}a{color:inherit}</style>
+</head>
+<body>
+<p>Bu sayfa taşındı: <a href="https://atalab.dev/tr/sabah/terms/">atalab.dev/tr/sabah/terms/</a></p>
+<p lang="en">This page has moved: <a href="https://atalab.dev/sabah/terms/">atalab.dev/sabah/terms/</a></p>
+</body>
+</html>
